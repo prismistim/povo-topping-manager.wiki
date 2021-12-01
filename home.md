@@ -3,7 +3,7 @@
 - 各項目を一度読んでおいてください
 
 ## 内容
-[[開発の流れ|flow]]
-[[issueの作り方|issue]]
-[[ブランチ名について|branch]]
-[[コミットメッセージについて|commit_message]]
+- [[開発の流れ|flow]]
+- [[issueの作り方|issue]]
+- [[ブランチ名について|branch]]
+- [[コミットメッセージについて|commit_message]]
