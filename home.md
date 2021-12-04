@@ -4,6 +4,7 @@
 
 ## 内容
 - [[開発の流れ|flow]]
+- [[デザイン案について|design]]
 - [[issueの作り方|issue]]
 - [[ブランチ名について|branch]]
 - [[コミットメッセージについて|commit_message]]
